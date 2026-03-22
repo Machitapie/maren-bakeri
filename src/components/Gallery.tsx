@@ -10,7 +10,7 @@ const images = [
     span: "md:col-span-2 md:row-span-2",
   },
   {
-    src: "https://images.unsplash.com/photo-1549931319-a545753467c8?w=600&q=80",
+    src: "https://images.unsplash.com/photo-1630674195934-575b0bd8cee1?w=600&q=80",
     alt: "Fresh sourdough loaves",
     span: "",
   },
@@ -20,7 +20,7 @@ const images = [
     span: "",
   },
   {
-    src: "https://images.unsplash.com/photo-1486427944544-d2c246c4df14?w=600&q=80",
+    src: "https://images.unsplash.com/photo-1771498326035-c148ca1511de?w=600&q=80",
     alt: "Pastry display",
     span: "md:col-span-2",
   },

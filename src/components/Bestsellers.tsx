@@ -9,28 +9,28 @@ const items = [
     desc: "Langtidshevet med vår egen surdeigsstarter. Sprø skorpe, luftig kjerne.",
     price: "69 kr",
     image:
-      "https://images.unsplash.com/photo-1585478259715-876acc5be8eb?w=600&q=80",
+      "https://images.unsplash.com/photo-1597604391235-a7429b4b350c?w=600&q=80",
   },
   {
     name: "Kanelbolle",
     desc: "Myke, smørbakte og rause med ekte Ceylon-kanel. Vår signatur.",
     price: "45 kr",
     image:
-      "https://images.unsplash.com/photo-1609126979532-6aafa6753ea7?w=600&q=80",
+      "https://images.unsplash.com/photo-1694632288834-17d86b340745?w=600&q=80",
   },
   {
     name: "Croissant",
     desc: "Smørbakt i 48 timer. Flakete, gyllen, og nesten uforsvarlig god.",
     price: "42 kr",
     image:
-      "https://images.unsplash.com/photo-1555507036-ab1f4038024a?w=600&q=80",
+      "https://images.unsplash.com/photo-1623334044303-241021148842?w=600&q=80",
   },
   {
     name: "Kardemommebolle",
     desc: "Fylt med nymalt kardemomme og toppet med perlesukker.",
     price: "45 kr",
     image:
-      "https://images.unsplash.com/photo-1619221882266-c3a307573ea8?w=600&q=80",
+      "https://images.unsplash.com/photo-1764608871512-f8909f6bbbcd?w=600&q=80",
   },
   {
     name: "Rugbrød",
